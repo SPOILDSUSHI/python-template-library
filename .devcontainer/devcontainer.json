@@ -1,5 +1,5 @@
 {
-  "name": "python-template",
+  "name": "python-template-library",
   "build": {
     "dockerfile": "../container/Dockerfile",
     "context": "../container"
